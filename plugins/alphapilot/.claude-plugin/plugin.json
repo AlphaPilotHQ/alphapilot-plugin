@@ -1,0 +1,12 @@
+{
+  "name": "alphapilot",
+  "displayName": "AlphaPilot",
+  "version": "1.0.0",
+  "description": "Test factors, backtest strategies on crypto and US stock data, and manage your AlphaPilot strategies from your agent.",
+  "author": {
+    "name": "AlphaPilot",
+    "url": "https://www.alphapilot.tech"
+  },
+  "homepage": "https://www.alphapilot.tech",
+  "repository": "https://github.com/AlphaPilotHQ/alphapilot-plugin"
+}

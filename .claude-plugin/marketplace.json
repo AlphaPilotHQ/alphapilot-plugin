@@ -1,0 +1,15 @@
+{
+  "name": "alphapilot",
+  "owner": {
+    "name": "AlphaPilot",
+    "url": "https://www.alphapilot.tech"
+  },
+  "description": "AlphaPilot's plugin marketplace.",
+  "plugins": [
+    {
+      "name": "alphapilot",
+      "source": "./plugins/alphapilot",
+      "description": "Test factors, backtest strategies on crypto and US stock data, and manage your AlphaPilot strategies from your agent."
+    }
+  ]
+}

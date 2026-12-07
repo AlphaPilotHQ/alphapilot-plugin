@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "alphapilot",
+  "displayName": "AlphaPilot",
+  "version": "1.0.0",
+  "description": "Test factors, backtest strategies on crypto and US stock data, and manage your AlphaPilot strategies from your agent.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Test a few momentum and trend factors on liquid crypto perps.",
+    "Backtest a weekly long-short strategy on the best factor, after fees and funding.",
+    "List my strategies and how their live runs are doing."
+  ],
+  "author": {
+    "name": "AlphaPilot",
+    "url": "https://www.alphapilot.tech"
+  },
+  "homepage": "https://www.alphapilot.tech",
+  "repository": "https://github.com/AlphaPilotHQ/alphapilot-plugin"
+}

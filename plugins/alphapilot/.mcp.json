@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alphapilot": {
+      "type": "http",
+      "url": "https://api.alphapilot.tech/mcp"
+    }
+  }
+}

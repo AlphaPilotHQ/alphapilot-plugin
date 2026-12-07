@@ -1,0 +1,29 @@
+{
+  "name": "alphapilot",
+  "version": "1.0.0",
+  "description": "Test factors, backtest strategies on crypto and US stock data, and manage your AlphaPilot strategies from your agent.",
+  "author": {
+    "name": "AlphaPilot",
+    "url": "https://www.alphapilot.tech"
+  },
+  "homepage": "https://www.alphapilot.tech",
+  "repository": "https://github.com/AlphaPilotHQ/alphapilot-plugin",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AlphaPilot",
+    "shortDescription": "Test, backtest and manage trading strategies.",
+    "longDescription": "Good strategies don't rely on luck. They're validated by statistics.\n\nWith the AlphaPilot plugin, your agent can test factor ideas, backtest strategies after fees and funding, train models, and create, publish and stop your strategies on AlphaPilot, using crypto and US stock market data. Starting a live run, deposits and withdrawals stay on alphapilot.tech, where you confirm them yourself.",
+    "developerName": "AlphaPilot",
+    "category": "Productivity",
+    "websiteURL": "https://www.alphapilot.tech",
+    "privacyPolicyURL": "https://www.alphapilot.tech/privacy",
+    "termsOfServiceURL": "https://www.alphapilot.tech/terms",
+    "defaultPrompt": [
+      "Test a few momentum and trend factors on liquid crypto perps.",
+      "Backtest a weekly long-short strategy on the best factor, after fees and funding.",
+      "List my strategies and how their live runs are doing."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

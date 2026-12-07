@@ -1,0 +1,20 @@
+{
+  "name": "alphapilot",
+  "interface": {
+    "displayName": "AlphaPilot"
+  },
+  "plugins": [
+    {
+      "name": "alphapilot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/alphapilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
